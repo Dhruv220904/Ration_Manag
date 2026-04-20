@@ -121,3 +121,39 @@ Add screenshots in a /screenshots folder.
 ## 👨‍💻 Author
 
 Dhruv Saxena
+
+## Project Structure
+
+```text
+SAP_Project/
+├── client/
+│   ├── index.html
+│   ├── package.json
+│   ├── vite.config.js
+│   └── src/
+│       ├── api/
+│       ├── components/
+│       ├── context/
+│       ├── hooks/
+│       ├── layout/
+│       ├── pages/
+│       ├── styles/
+│       └── utils/
+├── server/
+│   ├── .env.example
+│   ├── package.json
+│   └── src/
+│       ├── config/
+│       ├── controllers/
+│       ├── data/
+│       ├── middleware/
+│       ├── routes/
+│       ├── services/
+│       └── utils/
+├── stitch_smart_ration_manager/
+├── package.json
+├── pnpm-workspace.yaml
+└── README.md
+```
+
+\
