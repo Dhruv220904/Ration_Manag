@@ -104,8 +104,43 @@ cds watch
 
 ## 📸 Screenshots
 
-Add screenshots in a /screenshots folder.
+### 📊 Dashboard Overview
+![Dashboard](screenshots/Screenshot%202026-04-20%20at%202.39.58%20PM.png)
 
+---
+
+### 👥 Beneficiary Management
+![Beneficiaries](screenshots/Screenshot%202026-04-20%20at%202.40.26%20PM.png)
+
+---
+
+### 📦 Allocation Registry
+![Allocation](screenshots/Screenshot%202026-04-20%20at%202.40.32%20PM.png)
+
+---
+
+### 📋 Allocation Cards View
+![Allocation Cards](screenshots/Screenshot%202026-04-20%20at%202.40.34%20PM.png)
+
+---
+
+### 🧾 Distribution Console
+![Distribution Console](screenshots/Screenshot%202026-04-20%20at%202.40.37%20PM.png)
+
+---
+
+### 📑 Distribution Table
+![Distribution Table](screenshots/Screenshot%202026-04-20%20at%202.40.39%20PM.png)
+
+---
+
+### 🏬 Inventory Status
+![Inventory](screenshots/Screenshot%202026-04-20%20at%202.40.42%20PM.png)
+
+---
+
+### 📜 Transaction History
+![History](screenshots/Screenshot%202026-04-20%20at%202.40.45%20PM.png)
 ---
 
 ## 🔮 Future Improvements
