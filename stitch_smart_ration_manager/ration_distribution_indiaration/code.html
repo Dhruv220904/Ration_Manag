@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>IndiaRation - Distribution</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&amp;family=Public+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-secondary-fixed-variant": "#005303",
+                      "on-secondary-container": "#007306",
+                      "surface-tint": "#0c56d0",
+                      "on-tertiary-container": "#ffc6b2",
+                      "surface-container-low": "#f3f4f5",
+                      "surface-container": "#edeeef",
+                      "on-primary": "#ffffff",
+                      "tertiary-container": "#a33500",
+                      "on-secondary-fixed": "#002200",
+                      "outline-variant": "#c3c6d6",
+                      "primary-fixed": "#dae2ff",
+                      "on-secondary": "#ffffff",
+                      "tertiary-fixed-dim": "#ffb59b",
+                      "on-error-container": "#93000a",
+                      "inverse-on-surface": "#f0f1f2",
+                      "secondary-fixed": "#94fa81",
+                      "secondary-container": "#91f77e",
+                      "primary-container": "#0052cc",
+                      "error": "#ba1a1a",
+                      "primary-fixed-dim": "#b2c5ff",
+                      "error-container": "#ffdad6",
+                      "tertiary-fixed": "#ffdbcf",
+                      "on-tertiary-fixed-variant": "#812800",
+                      "tertiary": "#7b2600",
+                      "on-primary-container": "#c4d2ff",
+                      "on-error": "#ffffff",
+                      "on-background": "#191c1d",
+                      "surface-dim": "#d9dadb",
+                      "secondary-fixed-dim": "#79dd68",
+                      "inverse-surface": "#2e3132",
+                      "surface": "#f8f9fa",
+                      "primary": "#003d9b",
+                      "surface-container-high": "#e7e8e9",
+                      "on-tertiary-fixed": "#380d00",
+                      "on-surface-variant": "#434654",
+                      "secondary": "#006e06",
+                      "on-primary-fixed": "#001848",
+                      "surface-container-lowest": "#ffffff",
+                      "on-tertiary": "#ffffff",
+                      "inverse-primary": "#b2c5ff",
+                      "outline": "#737685",
+                      "surface-bright": "#f8f9fa",
+                      "background": "#f8f9fa",
+                      "surface-container-highest": "#e1e3e4",
+                      "on-surface": "#191c1d",
+                      "on-primary-fixed-variant": "#0040a2",
+                      "surface-variant": "#e1e3e4"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {},
+              "fontFamily": {
+                      "headline": [
+                              "Inter"
+                      ],
+                      "body": [
+                              "Inter"
+                      ],
+                      "label": [
+                              "Public Sans"
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        .material-symbols-outlined {
+          font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .icon-fill {
+            font-variation-settings: 'FILL' 1;
+        }
+      </style>
+</head>
+<body class="bg-surface text-on-surface font-body flex min-h-screen selection:bg-primary-container selection:text-on-primary-container">
+<!-- SideNavBar (Shared Component) -->
+<nav class="bg-slate-50 dark:bg-slate-950 text-blue-700 dark:text-blue-400 h-screen w-64 fixed left-0 top-0 z-40 bg-slate-100 dark:bg-slate-900 flex flex-col h-full p-4 space-y-2 hidden md:flex">
+<!-- Header -->
+<div class="mb-8 px-4 pt-4 flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container">
+<span class="material-symbols-outlined icon-fill text-2xl">verified_user</span>
+</div>
+<div>
+<h2 class="text-lg font-bold text-slate-900 dark:text-slate-100 font-headline tracking-tight">Ration System</h2>
+<p class="text-xs font-semibold font-label text-slate-600 dark:text-slate-400">Department of Food</p>
+</div>
+</div>
+<!-- Navigation Links -->
+<div class="flex-1 space-y-1">
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-slate-600 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-800 transition-all text-xs font-semibold font-label" href="#">
+<span class="material-symbols-outlined text-lg">dashboard</span>
+                Dashboard
+            </a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-slate-600 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-800 transition-all text-xs font-semibold font-label" href="#">
+<span class="material-symbols-outlined text-lg">group</span>
+                Beneficiaries
+            </a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-slate-600 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-800 transition-all text-xs font-semibold font-label" href="#">
+<span class="material-symbols-outlined text-lg">calculate</span>
+                Allocation
+            </a>
+<!-- Active Tab -->
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg bg-white dark:bg-slate-800 text-blue-700 dark:text-blue-300 shadow-sm font-bold translate-x-1 transition-transform text-xs font-label" href="#">
+<span class="material-symbols-outlined icon-fill text-lg">conveyor_belt</span>
+                Distribution
+            </a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-slate-600 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-800 transition-all text-xs font-semibold font-label" href="#">
+<span class="material-symbols-outlined text-lg">inventory_2</span>
+                Inventory
+            </a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-slate-600 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-800 transition-all text-xs font-semibold font-label" href="#">
+<span class="material-symbols-outlined text-lg">history</span>
+                History
+            </a>
+</div>
+<!-- CTA & Footer -->
+<div class="mt-auto space-y-4">
+<button class="w-full py-3 px-4 rounded-lg bg-error-container text-on-error-container font-label text-xs font-bold hover:bg-error hover:text-on-error transition-colors flex justify-center items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">warning</span>
+                Emergency Alert
+            </button>
+<div class="space-y-1">
+<a class="flex items-center gap-3 px-4 py-2 rounded-lg text-slate-600 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-800 transition-all text-xs font-semibold font-label" href="#">
+<span class="material-symbols-outlined text-lg">help</span>
+                    Help
+                </a>
+<a class="flex items-center gap-3 px-4 py-2 rounded-lg text-slate-600 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-800 transition-all text-xs font-semibold font-label" href="#">
+<span class="material-symbols-outlined text-lg">logout</span>
+                    Logout
+                </a>
+</div>
+</div>
+</nav>
+<!-- Main Content Area -->
+<main class="flex-1 md:ml-64 flex flex-col min-h-screen bg-surface">
+<!-- TopAppBar (Shared Component) -->
+<header class="bg-white/80 dark:bg-slate-900/80 backdrop-blur-md text-blue-700 dark:text-blue-400 w-full top-0 sticky z-50 bg-slate-50 dark:bg-slate-950 shadow-sm dark:shadow-none flex justify-between items-center px-6 py-3 h-[72px]">
+<div class="flex items-center gap-6">
+<!-- Search on left per JSON -->
+<div class="relative hidden sm:block">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 text-[20px]">search</span>
+<input class="bg-slate-100 dark:bg-slate-800 border-none rounded-full py-2 pl-10 pr-4 text-sm font-label text-slate-700 focus:ring-2 focus:ring-blue-700 w-64 transition-all" placeholder="Quick Search..." type="text"/>
+</div>
+<h1 class="text-xl font-black text-blue-800 dark:text-blue-300 tracking-tight font-headline hidden md:block">IndiaRation</h1>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 text-slate-500 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="p-2 text-slate-500 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined">settings</span>
+</button>
+<div class="h-8 w-[2px] bg-slate-200 dark:bg-slate-700 mx-2 hidden sm:block"></div>
+<div class="flex items-center gap-3">
+<div class="text-right hidden sm:block">
+<p class="text-sm font-bold font-headline text-slate-900 dark:text-white">Fair Price Shop #402</p>
+</div>
+<div class="w-10 h-10 rounded-full overflow-hidden bg-slate-200 border-2 border-white shadow-sm">
+<img alt="Operator Profile" class="w-full h-full object-cover" data-alt="close up portrait of an indian shop operator with a warm professional smile" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQwSJqQN5kOeMTqHguZnRCH2UEa1MmLLs9pE14lXeZ8DKV18PZNxxZFLw2gu3OQsHQR7ihZIWqvEvTHB3VdogW04dv1ke4Yc6Hhj3CMUPBOIxsYHxg9p3L6SGW8z50IqyYsM5YL2MfQiv6Rx-9M3x7WJyhG8a-QznyNyTmZonbb1DppKVnxMBGZqnEXnXIcNpLqGeZkCZAXRfRuAuGwUOCv2JSD3E-uSZRs3RTbMcvuQ81z-NW5F13uOcrei0KOmDZHfJ082yxZurH"/>
+</div>
+</div>
+</div>
+</header>
+<!-- Page Canvas -->
+<div class="p-8 max-w-[1400px] mx-auto w-full">
+<div class="mb-10 flex justify-between items-end">
+<div>
+<h2 class="text-[3.5rem] leading-[1.1] font-extrabold font-headline text-on-surface tracking-tight">Issue Allocation</h2>
+<p class="text-on-surface-variant font-body text-lg mt-2">Process secure distribution of commodities for eligible households.</p>
+</div>
+</div>
+<!-- Bento Grid Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+<!-- Left Column: The Form -->
+<div class="lg:col-span-8 space-y-8">
+<!-- Step 1: Beneficiary Selection -->
+<div class="bg-surface-container-lowest rounded-xl p-8 shadow-[0_12px_32px_-4px_rgba(25,28,29,0.08)]">
+<div class="flex items-center justify-between mb-6">
+<label class="font-label text-base text-on-surface-variant font-semibold tracking-wide uppercase">1. Locate Beneficiary</label>
+<span class="bg-surface-container-low text-on-surface px-3 py-1 rounded-full text-xs font-label font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">fingerprint</span> Biometric Ready
+                            </span>
+</div>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-on-surface-variant text-[24px]">id_card</span>
+<input class="w-full bg-surface-container-highest rounded-lg py-5 pl-14 pr-4 text-on-surface text-lg font-body font-medium placeholder:text-outline focus:outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-surface-tint focus:ring-offset-2 focus:ring-offset-surface transition-all border-none" placeholder="Enter 12-digit Aadhaar or Ration Card ID" type="text"/>
+</div>
+<!-- Simulated 'Found' State for visual completeness -->
+<div class="mt-6 bg-surface-container-low rounded-lg p-5 flex items-center justify-between">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center font-headline font-bold text-xl">
+                                    RP
+                                </div>
+<div>
+<h4 class="font-headline font-bold text-on-surface text-lg">Rajesh Patel Family</h4>
+<p class="font-label text-sm text-on-surface-variant">Card: AAY-89230491 • Members: 4</p>
+</div>
+</div>
+<span class="bg-secondary-container text-on-secondary-container px-4 py-1.5 rounded-full text-sm font-label font-bold flex items-center gap-2">
+<span class="material-symbols-outlined icon-fill text-[18px]">check_circle</span> Active
+                            </span>
+</div>
+</div>
+<!-- Step 2: Item Selection -->
+<div class="bg-surface-container-lowest rounded-xl p-8 shadow-[0_12px_32px_-4px_rgba(25,28,29,0.08)]">
+<label class="font-label text-base text-on-surface-variant font-semibold tracking-wide uppercase mb-6 block">2. Select Commodity</label>
+<div class="grid grid-cols-3 gap-4">
+<!-- Active Item (Rice) -->
+<button class="bg-primary-fixed border-2 border-primary rounded-xl p-6 flex flex-col items-center justify-center gap-3 transition-transform hover:-translate-y-1">
+<div class="w-14 h-14 rounded-full bg-primary text-on-primary flex items-center justify-center">
+<span class="material-symbols-outlined icon-fill text-[32px]">rice_bowl</span>
+</div>
+<span class="font-headline font-bold text-on-primary-fixed text-lg">Fortified Rice</span>
+</button>
+<!-- Inactive Item (Wheat) -->
+<button class="bg-surface-container-low border-2 border-transparent hover:border-outline-variant rounded-xl p-6 flex flex-col items-center justify-center gap-3 transition-transform hover:-translate-y-1">
+<div class="w-14 h-14 rounded-full bg-surface-container-highest text-on-surface flex items-center justify-center">
+<span class="material-symbols-outlined text-[32px]">grass</span>
+</div>
+<span class="font-headline font-bold text-on-surface text-lg">Wheat</span>
+</button>
+<!-- Inactive Item (Sugar) -->
+<button class="bg-surface-container-low border-2 border-transparent hover:border-outline-variant rounded-xl p-6 flex flex-col items-center justify-center gap-3 transition-transform hover:-translate-y-1">
+<div class="w-14 h-14 rounded-full bg-surface-container-highest text-on-surface flex items-center justify-center">
+<span class="material-symbols-outlined text-[32px]">dataset</span>
+</div>
+<span class="font-headline font-bold text-on-surface text-lg">Sugar</span>
+</button>
+</div>
+</div>
+<!-- Step 3: Quantity Input -->
+<div class="bg-surface-container-lowest rounded-xl p-8 shadow-[0_12px_32px_-4px_rgba(25,28,29,0.08)]">
+<div class="flex items-center justify-between mb-6">
+<label class="font-label text-base text-on-surface-variant font-semibold tracking-wide uppercase">3. Issue Quantity</label>
+<span class="text-on-surface-variant font-label text-sm">Entitlement: <strong class="text-on-surface text-base">20 kg</strong></span>
+</div>
+<div class="flex items-end gap-6">
+<div class="w-1/2">
+<div class="relative">
+<input class="w-full bg-surface-container-highest rounded-lg py-6 px-6 text-on-surface text-4xl font-headline font-black text-center focus:outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-surface-tint border-none" type="number" value="15"/>
+<span class="absolute right-6 top-1/2 -translate-y-1/2 text-on-surface-variant font-headline font-bold text-2xl">kg</span>
+</div>
+</div>
+<div class="w-1/2 pb-4">
+<div class="flex items-center gap-2 text-primary font-label font-bold bg-primary-fixed-dim/30 px-4 py-3 rounded-md">
+<span class="material-symbols-outlined text-[20px]">info</span>
+                                    5 kg remaining for current month
+                                </div>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Context & Action -->
+<div class="lg:col-span-4">
+<div class="sticky top-[100px]">
+<div class="bg-surface-container-lowest rounded-xl p-8 shadow-[0_12px_32px_-4px_rgba(25,28,29,0.08)]">
+<h3 class="font-headline font-bold text-xl text-on-surface mb-6 border-b-2 border-surface-container-low pb-4">Transaction Context</h3>
+<!-- Real-time Stock Check -->
+<div class="space-y-6">
+<div>
+<p class="font-label text-sm text-on-surface-variant mb-1">Shop Inventory (Rice)</p>
+<div class="flex items-end justify-between">
+<span class="font-headline font-black text-3xl text-on-surface">4,250 <span class="text-lg text-on-surface-variant font-medium">kg</span></span>
+<div class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded text-xs font-bold font-label flex items-center gap-1">
+                                            Sufficient
+                                        </div>
+</div>
+</div>
+<div class="bg-surface-container-low p-4 rounded-lg">
+<div class="flex justify-between items-center mb-2">
+<span class="font-label text-sm text-on-surface-variant">Post-Transaction</span>
+<span class="font-headline font-bold text-on-surface">4,235 kg</span>
+</div>
+<!-- Visual progress bar without lines -->
+<div class="w-full h-2 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-secondary w-[85%] rounded-full"></div>
+</div>
+</div>
+</div>
+<!-- Primary Action -->
+<div class="mt-10">
+<button class="w-full bg-gradient-to-br from-primary to-primary-container text-on-primary rounded-xl py-5 text-xl font-headline font-bold shadow-[0_12px_32px_-4px_rgba(0,61,155,0.25)] transition-transform hover:-translate-y-1 hover:shadow-[0_16px_40px_-4px_rgba(0,61,155,0.35)] flex items-center justify-center gap-3">
+<span class="material-symbols-outlined icon-fill text-[28px]">receipt_long</span>
+                                    Confirm &amp; Distribute
+                                </button>
+<p class="text-center font-label text-xs text-outline mt-4">Action requires biometric authentication</p>
+</div>
+</div>
+<!-- Help Card -->
+<div class="mt-6 bg-surface-container-low rounded-xl p-6">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-outline mt-1 text-[24px]">support_agent</span>
+<div>
+<h4 class="font-headline font-bold text-on-surface text-sm">System Issues?</h4>
+<p class="font-label text-xs text-on-surface-variant mt-1 leading-relaxed">If biometric authentication fails repeatedly, switch to OTP verification mode or contact district support.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</body></html>

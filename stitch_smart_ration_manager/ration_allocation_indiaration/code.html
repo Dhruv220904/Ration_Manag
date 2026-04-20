@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>IndiaRation - Allocation</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;family=Public+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-secondary-fixed-variant": "#005303",
+                      "on-secondary-container": "#007306",
+                      "surface-tint": "#0c56d0",
+                      "on-tertiary-container": "#ffc6b2",
+                      "surface-container-low": "#f3f4f5",
+                      "surface-container": "#edeeef",
+                      "on-primary": "#ffffff",
+                      "tertiary-container": "#a33500",
+                      "on-secondary-fixed": "#002200",
+                      "outline-variant": "#c3c6d6",
+                      "primary-fixed": "#dae2ff",
+                      "on-secondary": "#ffffff",
+                      "tertiary-fixed-dim": "#ffb59b",
+                      "on-error-container": "#93000a",
+                      "inverse-on-surface": "#f0f1f2",
+                      "secondary-fixed": "#94fa81",
+                      "secondary-container": "#91f77e",
+                      "primary-container": "#0052cc",
+                      "error": "#ba1a1a",
+                      "primary-fixed-dim": "#b2c5ff",
+                      "error-container": "#ffdad6",
+                      "tertiary-fixed": "#ffdbcf",
+                      "on-tertiary-fixed-variant": "#812800",
+                      "tertiary": "#7b2600",
+                      "on-primary-container": "#c4d2ff",
+                      "on-error": "#ffffff",
+                      "on-background": "#191c1d",
+                      "surface-dim": "#d9dadb",
+                      "secondary-fixed-dim": "#79dd68",
+                      "inverse-surface": "#2e3132",
+                      "surface": "#f8f9fa",
+                      "primary": "#003d9b",
+                      "surface-container-high": "#e7e8e9",
+                      "on-tertiary-fixed": "#380d00",
+                      "on-surface-variant": "#434654",
+                      "secondary": "#006e06",
+                      "on-primary-fixed": "#001848",
+                      "surface-container-lowest": "#ffffff",
+                      "on-tertiary": "#ffffff",
+                      "inverse-primary": "#b2c5ff",
+                      "outline": "#737685",
+                      "surface-bright": "#f8f9fa",
+                      "background": "#f8f9fa",
+                      "surface-container-highest": "#e1e3e4",
+                      "on-surface": "#191c1d",
+                      "on-primary-fixed-variant": "#0040a2",
+                      "surface-variant": "#e1e3e4"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {},
+              "fontFamily": {
+                      "headline": [
+                              "Inter"
+                      ],
+                      "body": [
+                              "Inter"
+                      ],
+                      "label": [
+                              "Public Sans"
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        .glass-header { backdrop-filter: blur(20px); }
+        .soft-shadow { box-shadow: 0 12px 32px -4px rgba(25, 28, 29, 0.08); }
+        .ghost-border { border: 1px solid rgba(195, 198, 214, 0.15); }
+      </style>
+</head>
+<body class="bg-surface font-body text-on-surface flex min-h-screen antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- SideNavBar -->
+<aside class="bg-slate-50 h-screen w-64 fixed left-0 top-0 z-40 flex flex-col h-full p-4 space-y-2 flat no shadows hidden md:flex">
+<div class="mb-8 px-4 mt-4">
+<h1 class="text-lg font-bold text-slate-900 tracking-tight">Ration System</h1>
+<p class="text-xs font-semibold text-slate-500 font-label mt-1">Department of Food</p>
+</div>
+<nav class="flex-1 space-y-1">
+<a class="flex items-center px-4 py-3 text-slate-600 hover:bg-slate-200 transition-all rounded-lg group" href="#">
+<span class="material-symbols-outlined mr-3 text-slate-400 group-hover:text-slate-600 transition-colors" data-icon="dashboard">dashboard</span>
+<span class="text-sm font-semibold font-label">Dashboard</span>
+</a>
+<a class="flex items-center px-4 py-3 text-slate-600 hover:bg-slate-200 transition-all rounded-lg group" href="#">
+<span class="material-symbols-outlined mr-3 text-slate-400 group-hover:text-slate-600 transition-colors" data-icon="group">group</span>
+<span class="text-sm font-semibold font-label">Beneficiaries</span>
+</a>
+<!-- Active State -->
+<a class="flex items-center px-4 py-3 bg-white text-blue-700 shadow-sm rounded-lg font-bold translate-x-1 transition-transform" href="#">
+<span class="material-symbols-outlined mr-3 text-blue-700" data-icon="calculate" data-weight="fill" style="font-variation-settings: 'FILL' 1;">calculate</span>
+<span class="text-sm font-bold font-label">Allocation</span>
+</a>
+<a class="flex items-center px-4 py-3 text-slate-600 hover:bg-slate-200 transition-all rounded-lg group" href="#">
+<span class="material-symbols-outlined mr-3 text-slate-400 group-hover:text-slate-600 transition-colors" data-icon="conveyor_belt">conveyor_belt</span>
+<span class="text-sm font-semibold font-label">Distribution</span>
+</a>
+<a class="flex items-center px-4 py-3 text-slate-600 hover:bg-slate-200 transition-all rounded-lg group" href="#">
+<span class="material-symbols-outlined mr-3 text-slate-400 group-hover:text-slate-600 transition-colors" data-icon="inventory_2">inventory_2</span>
+<span class="text-sm font-semibold font-label">Inventory</span>
+</a>
+<a class="flex items-center px-4 py-3 text-slate-600 hover:bg-slate-200 transition-all rounded-lg group" href="#">
+<span class="material-symbols-outlined mr-3 text-slate-400 group-hover:text-slate-600 transition-colors" data-icon="history">history</span>
+<span class="text-sm font-semibold font-label">History</span>
+</a>
+</nav>
+<div class="mt-auto space-y-4 pt-4">
+<button class="w-full flex items-center justify-center px-4 py-3 bg-red-50 text-red-700 rounded-lg text-sm font-semibold hover:bg-red-100 transition-colors">
+<span class="material-symbols-outlined mr-2 text-red-600" data-icon="warning">warning</span>
+                Emergency Alert
+            </button>
+<div class="space-y-1">
+<a class="flex items-center px-4 py-2 text-slate-600 hover:bg-slate-200 transition-all rounded-lg" href="#">
+<span class="material-symbols-outlined mr-3 text-slate-400" data-icon="help">help</span>
+<span class="text-xs font-semibold font-label">Help</span>
+</a>
+<a class="flex items-center px-4 py-2 text-slate-600 hover:bg-slate-200 transition-all rounded-lg" href="#">
+<span class="material-symbols-outlined mr-3 text-slate-400" data-icon="logout">logout</span>
+<span class="text-xs font-semibold font-label">Logout</span>
+</a>
+</div>
+</div>
+</aside>
+<!-- Main Content Wrapper -->
+<div class="flex-1 md:ml-64 flex flex-col min-h-screen bg-surface">
+<!-- TopAppBar -->
+<header class="bg-white/80 backdrop-blur-md w-full top-0 sticky z-50 shadow-sm flex justify-between items-center px-6 py-3 transition-colors duration-200">
+<div class="flex items-center gap-6">
+<h2 class="text-xl font-black text-blue-800 tracking-tight font-headline hidden md:block">IndiaRation</h2>
+<!-- Search Bar -->
+<div class="relative hidden sm:block w-64 md:w-80 lg:w-96">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 pointer-events-none" data-icon="search">search</span>
+<input class="w-full bg-slate-100 text-slate-900 text-sm font-medium font-label rounded-full py-2 pl-10 pr-4 focus:outline-none focus:ring-2 focus:ring-blue-500/50 transition-all border-none placeholder-slate-400" placeholder="Search beneficiaries, IDs..." type="text"/>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 text-slate-500 hover:bg-slate-100 transition-colors rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+<button class="p-2 text-slate-500 hover:bg-slate-100 transition-colors rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+</button>
+<div class="h-8 w-[1px] bg-slate-200 mx-2"></div>
+<div class="flex items-center gap-3">
+<div class="flex flex-col items-end hidden sm:flex">
+<span class="text-sm font-bold font-headline text-blue-700">Fair Price Shop #402</span>
+<span class="text-xs font-medium font-label text-slate-500">Operator Profile</span>
+</div>
+<div class="h-10 w-10 rounded-full bg-blue-100 overflow-hidden flex items-center justify-center">
+<img alt="Operator Profile" class="h-full w-full object-cover" data-alt="close up portrait of a serious middle aged indian man in a white collared shirt against a plain background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCE6G3SeKUYZdrlJtf22yAowsvQXUwIu49X0i4465KtC1G7WDBTGUoWl8vKP0CX7qHz9cVmVFlQoJPZZ6JAZes6QwQmyXuqTq-fJ2Xrr8bYh157HLJpkT2SY4yad0CJQamZyjsdmMm0rxKvo0Z8lYCKQ1wQ9ViXbjKzMaQ7HYZpgVPxvt5DwK8fxDuQaRUYfqSq-r31W4yDbS_ihbm2IXzw6Qo6cUFvcn8c9Uvoyhpv2f6lT8aB7p1EuvADXl6fkrCVwQWZpNAR-1po"/>
+</div>
+</div>
+</div>
+</header>
+<!-- Main Canvas -->
+<main class="flex-1 p-8 space-y-10 max-w-7xl mx-auto w-full">
+<!-- Page Header & Controls -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div class="space-y-2">
+<h1 class="text-4xl font-black font-headline text-on-surface tracking-tight">Allocation Registry</h1>
+<p class="text-base font-body text-on-surface-variant max-w-xl">Monthly calculated entitlements based on central norms and verified beneficiary data.</p>
+</div>
+<!-- Month Selector -->
+<div class="flex items-center bg-surface-container-low p-1.5 rounded-lg">
+<button class="px-4 py-2 text-sm font-label font-semibold text-on-surface-variant hover:text-on-surface transition-colors rounded-md">September</button>
+<button class="px-4 py-2 text-sm font-label font-bold bg-surface-container-lowest text-primary shadow-sm rounded-md soft-shadow">October</button>
+<button class="px-4 py-2 text-sm font-label font-semibold text-on-surface-variant hover:text-on-surface transition-colors rounded-md">November</button>
+</div>
+</div>
+<!-- Summary Metrics Panel (Glassmorphism & Tonal Shift) -->
+<div class="bg-surface-container-low rounded-2xl p-8 grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Metric 1 -->
+<div class="flex flex-col space-y-3">
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-xl" data-icon="group">group</span>
+<span class="text-sm font-label font-semibold uppercase tracking-wider">Eligible Families</span>
+</div>
+<div class="text-5xl font-headline font-black text-on-surface">1,248</div>
+<div class="text-sm font-label text-secondary flex items-center gap-1">
+<span class="material-symbols-outlined text-sm" data-icon="trending_up">trending_up</span>
+                        +12 from last month
+                    </div>
+</div>
+<!-- Metric 2 -->
+<div class="flex flex-col space-y-3">
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-xl" data-icon="grain">grain</span>
+<span class="text-sm font-label font-semibold uppercase tracking-wider">Rice Allocation (Kg)</span>
+</div>
+<div class="text-5xl font-headline font-black text-on-surface">18,720</div>
+<div class="text-sm font-label text-on-surface-variant">Standard PMGKAY norms applied</div>
+</div>
+<!-- Metric 3 -->
+<div class="flex flex-col space-y-3 relative">
+<div class="absolute right-0 top-0 h-12 w-12 bg-secondary-container rounded-full flex items-center justify-center text-on-secondary-container mix-blend-multiply opacity-50"></div>
+<div class="flex items-center gap-2 text-on-surface-variant z-10">
+<span class="material-symbols-outlined text-xl" data-icon="grass">grass</span>
+<span class="text-sm font-label font-semibold uppercase tracking-wider">Wheat Allocation (Kg)</span>
+</div>
+<div class="text-5xl font-headline font-black text-on-surface z-10">12,480</div>
+<div class="text-sm font-label text-secondary font-semibold flex items-center gap-1 z-10">
+<span class="material-symbols-outlined text-sm" data-icon="check_circle">check_circle</span>
+                        Stock Sufficient
+                    </div>
+</div>
+</div>
+<!-- Contextual Filter Bar -->
+<div class="flex flex-wrap items-center justify-between gap-4 py-2">
+<div class="flex gap-2">
+<button class="px-4 py-2 bg-surface-container-high text-primary font-label text-sm font-semibold rounded-full hover:bg-surface-variant transition-colors">All Categories</button>
+<button class="px-4 py-2 bg-transparent text-on-surface-variant font-label text-sm font-medium rounded-full hover:bg-surface-container transition-colors">AAY (Antyodaya)</button>
+<button class="px-4 py-2 bg-transparent text-on-surface-variant font-label text-sm font-medium rounded-full hover:bg-surface-container transition-colors">PHH (Priority)</button>
+</div>
+<button class="px-6 py-2.5 bg-gradient-to-br from-primary to-primary-container text-on-primary font-label text-sm font-bold rounded-xl soft-shadow hover:opacity-90 transition-opacity flex items-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="print">print</span>
+                    Print Manifest
+                </button>
+</div>
+<!-- Bento Grid List (Avoiding Standard Tables) -->
+<div class="grid grid-cols-1 lg:grid-cols-2 xl:grid-cols-3 gap-6">
+<!-- Card 1 (AAY) -->
+<div class="bg-surface-container-lowest rounded-2xl p-6 soft-shadow flex flex-col justify-between h-full group hover:-translate-y-1 transition-transform duration-300">
+<div>
+<div class="flex justify-between items-start mb-4">
+<div class="flex items-center gap-3">
+<div class="h-10 w-10 rounded-full bg-tertiary-container text-on-tertiary-container flex items-center justify-center font-headline font-bold text-lg">
+                                    S
+                                </div>
+<div>
+<h3 class="text-lg font-headline font-bold text-on-surface leading-tight">Sharma Household</h3>
+<p class="text-xs font-label text-on-surface-variant font-medium">ID: UP-402-8819</p>
+</div>
+</div>
+<span class="px-2.5 py-1 bg-tertiary-container text-on-tertiary-container text-[10px] font-label font-bold uppercase tracking-wider rounded-md">AAY</span>
+</div>
+<div class="text-sm font-label text-on-surface mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-slate-400 text-sm" data-icon="family_restroom">family_restroom</span>
+                            Family Size: <strong>5 Members</strong>
+</div>
+</div>
+<!-- Entitlement Block Nested Surface -->
+<div class="bg-surface-container-low rounded-xl p-4 flex gap-4 mt-auto">
+<div class="flex-1 flex flex-col items-center justify-center p-2 bg-surface-container-lowest rounded-lg">
+<span class="material-symbols-outlined text-primary mb-1" data-icon="grain">grain</span>
+<span class="text-xl font-headline font-black text-on-surface">35<span class="text-xs font-medium text-on-surface-variant ml-0.5">kg</span></span>
+<span class="text-[10px] font-label text-on-surface-variant uppercase tracking-wide mt-1">Rice</span>
+</div>
+<div class="flex-1 flex flex-col items-center justify-center p-2 bg-surface-container-lowest rounded-lg opacity-50 grayscale">
+<span class="material-symbols-outlined text-on-surface-variant mb-1" data-icon="grass">grass</span>
+<span class="text-xl font-headline font-black text-on-surface">0<span class="text-xs font-medium text-on-surface-variant ml-0.5">kg</span></span>
+<span class="text-[10px] font-label text-on-surface-variant uppercase tracking-wide mt-1">Wheat</span>
+</div>
+</div>
+</div>
+<!-- Card 2 (PHH) -->
+<div class="bg-surface-container-lowest rounded-2xl p-6 soft-shadow flex flex-col justify-between h-full group hover:-translate-y-1 transition-transform duration-300">
+<div>
+<div class="flex justify-between items-start mb-4">
+<div class="flex items-center gap-3">
+<div class="h-10 w-10 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center font-headline font-bold text-lg">
+                                    V
+                                </div>
+<div>
+<h3 class="text-lg font-headline font-bold text-on-surface leading-tight">Verma Family</h3>
+<p class="text-xs font-label text-on-surface-variant font-medium">ID: UP-402-3321</p>
+</div>
+</div>
+<span class="px-2.5 py-1 bg-surface-container-high text-on-surface text-[10px] font-label font-bold uppercase tracking-wider rounded-md">PHH</span>
+</div>
+<div class="text-sm font-label text-on-surface mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-slate-400 text-sm" data-icon="family_restroom">family_restroom</span>
+                            Family Size: <strong>4 Members</strong>
+</div>
+</div>
+<!-- Entitlement Block Nested Surface -->
+<div class="bg-surface-container-low rounded-xl p-4 flex gap-4 mt-auto">
+<div class="flex-1 flex flex-col items-center justify-center p-2 bg-surface-container-lowest rounded-lg">
+<span class="material-symbols-outlined text-primary mb-1" data-icon="grain">grain</span>
+<span class="text-xl font-headline font-black text-on-surface">12<span class="text-xs font-medium text-on-surface-variant ml-0.5">kg</span></span>
+<span class="text-[10px] font-label text-on-surface-variant uppercase tracking-wide mt-1">Rice</span>
+</div>
+<div class="flex-1 flex flex-col items-center justify-center p-2 bg-surface-container-lowest rounded-lg">
+<span class="material-symbols-outlined text-primary mb-1" data-icon="grass">grass</span>
+<span class="text-xl font-headline font-black text-on-surface">8<span class="text-xs font-medium text-on-surface-variant ml-0.5">kg</span></span>
+<span class="text-[10px] font-label text-on-surface-variant uppercase tracking-wide mt-1">Wheat</span>
+</div>
+</div>
+</div>
+<!-- Card 3 (PHH - Single) -->
+<div class="bg-surface-container-lowest rounded-2xl p-6 soft-shadow flex flex-col justify-between h-full group hover:-translate-y-1 transition-transform duration-300">
+<div>
+<div class="flex justify-between items-start mb-4">
+<div class="flex items-center gap-3">
+<div class="h-10 w-10 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center font-headline font-bold text-lg">
+                                    K
+                                </div>
+<div>
+<h3 class="text-lg font-headline font-bold text-on-surface leading-tight">Kumar, R.</h3>
+<p class="text-xs font-label text-on-surface-variant font-medium">ID: UP-402-9902</p>
+</div>
+</div>
+<span class="px-2.5 py-1 bg-surface-container-high text-on-surface text-[10px] font-label font-bold uppercase tracking-wider rounded-md">PHH</span>
+</div>
+<div class="text-sm font-label text-on-surface mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-slate-400 text-sm" data-icon="person">person</span>
+                            Family Size: <strong>1 Member</strong>
+</div>
+</div>
+<!-- Entitlement Block Nested Surface -->
+<div class="bg-surface-container-low rounded-xl p-4 flex gap-4 mt-auto">
+<div class="flex-1 flex flex-col items-center justify-center p-2 bg-surface-container-lowest rounded-lg">
+<span class="material-symbols-outlined text-primary mb-1" data-icon="grain">grain</span>
+<span class="text-xl font-headline font-black text-on-surface">3<span class="text-xs font-medium text-on-surface-variant ml-0.5">kg</span></span>
+<span class="text-[10px] font-label text-on-surface-variant uppercase tracking-wide mt-1">Rice</span>
+</div>
+<div class="flex-1 flex flex-col items-center justify-center p-2 bg-surface-container-lowest rounded-lg">
+<span class="material-symbols-outlined text-primary mb-1" data-icon="grass">grass</span>
+<span class="text-xl font-headline font-black text-on-surface">2<span class="text-xs font-medium text-on-surface-variant ml-0.5">kg</span></span>
+<span class="text-[10px] font-label text-on-surface-variant uppercase tracking-wide mt-1">Wheat</span>
+</div>
+</div>
+</div>
+<!-- Card 4 (AAY) -->
+<div class="bg-surface-container-lowest rounded-2xl p-6 soft-shadow flex flex-col justify-between h-full group hover:-translate-y-1 transition-transform duration-300">
+<div>
+<div class="flex justify-between items-start mb-4">
+<div class="flex items-center gap-3">
+<div class="h-10 w-10 rounded-full bg-tertiary-container text-on-tertiary-container flex items-center justify-center font-headline font-bold text-lg">
+                                    D
+                                </div>
+<div>
+<h3 class="text-lg font-headline font-bold text-on-surface leading-tight">Devi Household</h3>
+<p class="text-xs font-label text-on-surface-variant font-medium">ID: UP-402-1145</p>
+</div>
+</div>
+<span class="px-2.5 py-1 bg-tertiary-container text-on-tertiary-container text-[10px] font-label font-bold uppercase tracking-wider rounded-md">AAY</span>
+</div>
+<div class="text-sm font-label text-on-surface mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-slate-400 text-sm" data-icon="family_restroom">family_restroom</span>
+                            Family Size: <strong>7 Members</strong>
+</div>
+</div>
+<!-- Entitlement Block Nested Surface -->
+<div class="bg-surface-container-low rounded-xl p-4 flex gap-4 mt-auto">
+<div class="flex-1 flex flex-col items-center justify-center p-2 bg-surface-container-lowest rounded-lg">
+<span class="material-symbols-outlined text-primary mb-1" data-icon="grain">grain</span>
+<span class="text-xl font-headline font-black text-on-surface">35<span class="text-xs font-medium text-on-surface-variant ml-0.5">kg</span></span>
+<span class="text-[10px] font-label text-on-surface-variant uppercase tracking-wide mt-1">Rice</span>
+</div>
+<div class="flex-1 flex flex-col items-center justify-center p-2 bg-surface-container-lowest rounded-lg opacity-50 grayscale">
+<span class="material-symbols-outlined text-on-surface-variant mb-1" data-icon="grass">grass</span>
+<span class="text-xl font-headline font-black text-on-surface">0<span class="text-xs font-medium text-on-surface-variant ml-0.5">kg</span></span>
+<span class="text-[10px] font-label text-on-surface-variant uppercase tracking-wide mt-1">Wheat</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Pagination/Load More (Subtle integration) -->
+<div class="flex justify-center pt-8 pb-12">
+<button class="px-6 py-3 bg-surface-container-high text-primary font-label text-sm font-bold rounded-xl hover:bg-surface-variant transition-colors flex items-center gap-2">
+                    Load More Beneficiaries
+                    <span class="material-symbols-outlined text-sm" data-icon="expand_more">expand_more</span>
+</button>
+</div>
+</main>
+</div>
+</body></html>

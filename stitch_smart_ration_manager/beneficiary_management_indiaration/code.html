@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>IndiaRation - Beneficiary Management</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Public+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-fixed-variant": "#005303",
+                        "on-secondary-container": "#007306",
+                        "surface-tint": "#0c56d0",
+                        "on-tertiary-container": "#ffc6b2",
+                        "surface-container-low": "#f3f4f5",
+                        "surface-container": "#edeeef",
+                        "on-primary": "#ffffff",
+                        "tertiary-container": "#a33500",
+                        "on-secondary-fixed": "#002200",
+                        "outline-variant": "#c3c6d6",
+                        "primary-fixed": "#dae2ff",
+                        "on-secondary": "#ffffff",
+                        "tertiary-fixed-dim": "#ffb59b",
+                        "on-error-container": "#93000a",
+                        "inverse-on-surface": "#f0f1f2",
+                        "secondary-fixed": "#94fa81",
+                        "secondary-container": "#91f77e",
+                        "primary-container": "#0052cc",
+                        "error": "#ba1a1a",
+                        "primary-fixed-dim": "#b2c5ff",
+                        "error-container": "#ffdad6",
+                        "tertiary-fixed": "#ffdbcf",
+                        "on-tertiary-fixed-variant": "#812800",
+                        "tertiary": "#7b2600",
+                        "on-primary-container": "#c4d2ff",
+                        "on-error": "#ffffff",
+                        "on-background": "#191c1d",
+                        "surface-dim": "#d9dadb",
+                        "secondary-fixed-dim": "#79dd68",
+                        "inverse-surface": "#2e3132",
+                        "surface": "#f8f9fa",
+                        "primary": "#003d9b",
+                        "surface-container-high": "#e7e8e9",
+                        "on-tertiary-fixed": "#380d00",
+                        "on-surface-variant": "#434654",
+                        "secondary": "#006e06",
+                        "on-primary-fixed": "#001848",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "inverse-primary": "#b2c5ff",
+                        "outline": "#737685",
+                        "surface-bright": "#f8f9fa",
+                        "background": "#f8f9fa",
+                        "surface-container-highest": "#e1e3e4",
+                        "on-surface": "#191c1d",
+                        "on-primary-fixed-variant": "#0040a2",
+                        "surface-variant": "#e1e3e4"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Inter", "sans-serif"],
+                        "body": ["Inter", "sans-serif"],
+                        "label": ["Public Sans", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            background-color: theme('colors.surface');
+            color: theme('colors.on-surface');
+            font-family: theme('fontFamily.body');
+        }
+    </style>
+</head>
+<body class="flex min-h-screen">
+<!-- SideNavBar -->
+<aside class="bg-surface-container-low text-primary flex flex-col h-screen w-64 fixed left-0 top-0 z-40 p-4 space-y-2 flat no shadows">
+<div class="mb-8 px-4">
+<h2 class="text-lg font-bold text-on-surface font-headline">Ration System</h2>
+<p class="text-xs text-on-surface-variant font-label mt-1">Department of Food</p>
+</div>
+<nav class="flex-1 space-y-1">
+<a class="flex items-center px-4 py-3 text-slate-600 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-800 transition-all rounded-lg group" href="#">
+<span class="material-symbols-outlined mr-3 text-on-surface-variant group-hover:text-primary transition-colors" data-icon="dashboard">dashboard</span>
+<span class="text-xs font-semibold font-label group-hover:text-primary transition-colors">Dashboard</span>
+</a>
+<a class="flex items-center px-4 py-3 bg-white dark:bg-slate-800 text-primary dark:text-blue-300 shadow-sm rounded-lg font-bold opacity-80 transition-opacity translate-x-1 transition-transform group" href="#">
+<span class="material-symbols-outlined mr-3 text-primary" data-icon="group">group</span>
+<span class="text-xs font-semibold font-label text-primary">Beneficiaries</span>
+</a>
+<a class="flex items-center px-4 py-3 text-slate-600 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-800 transition-all rounded-lg group" href="#">
+<span class="material-symbols-outlined mr-3 text-on-surface-variant group-hover:text-primary transition-colors" data-icon="calculate">calculate</span>
+<span class="text-xs font-semibold font-label group-hover:text-primary transition-colors">Allocation</span>
+</a>
+<a class="flex items-center px-4 py-3 text-slate-600 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-800 transition-all rounded-lg group" href="#">
+<span class="material-symbols-outlined mr-3 text-on-surface-variant group-hover:text-primary transition-colors" data-icon="conveyor_belt">conveyor_belt</span>
+<span class="text-xs font-semibold font-label group-hover:text-primary transition-colors">Distribution</span>
+</a>
+<a class="flex items-center px-4 py-3 text-slate-600 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-800 transition-all rounded-lg group" href="#">
+<span class="material-symbols-outlined mr-3 text-on-surface-variant group-hover:text-primary transition-colors" data-icon="inventory_2">inventory_2</span>
+<span class="text-xs font-semibold font-label group-hover:text-primary transition-colors">Inventory</span>
+</a>
+<a class="flex items-center px-4 py-3 text-slate-600 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-800 transition-all rounded-lg group" href="#">
+<span class="material-symbols-outlined mr-3 text-on-surface-variant group-hover:text-primary transition-colors" data-icon="history">history</span>
+<span class="text-xs font-semibold font-label group-hover:text-primary transition-colors">History</span>
+</a>
+</nav>
+<div class="mt-auto">
+<button class="w-full flex items-center justify-center px-4 py-2 bg-error-container text-on-error-container rounded-lg font-label text-sm font-semibold mb-4 hover:bg-error/20 transition-colors">
+<span class="material-symbols-outlined mr-2 text-sm" data-icon="warning">warning</span>
+                Emergency Alert
+            </button>
+<a class="flex items-center px-4 py-2 text-slate-600 hover:bg-slate-200 transition-all rounded-lg group" href="#">
+<span class="material-symbols-outlined mr-3 text-on-surface-variant" data-icon="help">help</span>
+<span class="text-xs font-semibold font-label">Help</span>
+</a>
+<a class="flex items-center px-4 py-2 text-slate-600 hover:bg-slate-200 transition-all rounded-lg group mt-1" href="#">
+<span class="material-symbols-outlined mr-3 text-on-surface-variant" data-icon="logout">logout</span>
+<span class="text-xs font-semibold font-label">Logout</span>
+</a>
+</div>
+</aside>
+<!-- Main Content Area -->
+<div class="flex-1 ml-64 flex flex-col min-h-screen bg-surface">
+<!-- TopAppBar -->
+<header class="bg-surface-container-lowest/80 backdrop-blur-md text-primary flex justify-between items-center w-full px-6 py-3 docked full-width top-0 sticky z-50 tonal-shift bg-surface-container shadow-sm">
+<div class="flex items-center">
+<span class="text-xl font-black text-primary tracking-tight font-headline mr-8">IndiaRation</span>
+<div class="relative hidden md:block">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant" data-icon="search">search</span>
+<input class="pl-10 pr-4 py-2 bg-surface-container-highest rounded-md border-none focus:ring-2 focus:ring-surface-tint focus:bg-surface-container-lowest text-sm font-label w-64 transition-all outline-none" placeholder="Search..." type="text"/>
+</div>
+</div>
+<div class="flex items-center space-x-4">
+<button class="p-2 text-on-surface-variant hover:bg-surface-container-high rounded-full transition-colors relative">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+<span class="absolute top-1 right-1 w-2 h-2 bg-error rounded-full"></span>
+</button>
+<button class="p-2 text-on-surface-variant hover:bg-surface-container-high rounded-full transition-colors">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+</button>
+<div class="h-6 w-px bg-outline-variant/30 mx-2"></div>
+<div class="flex items-center bg-surface-container-low px-3 py-1.5 rounded-full">
+<span class="text-sm font-medium font-label text-on-surface mr-2">Fair Price Shop #402</span>
+<img alt="Operator Profile" class="w-8 h-8 rounded-full object-cover border border-outline-variant/20" data-alt="Close up portrait of a serious indian man in a professional setting, soft natural light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCeREPdvBj8u8WZvmJASiAGbH-OOMLcBEd8hvNyWf7lzi5Ksv8IumCPfFix56W6zZLIkxzFz3gFtzxHI4ukVpnLZNNZ8vkmZybAPTcW7AJNela0rRjXpGJiRRuJPWP101PXXmbVuz0q_oWqR47Q6SZup_ppCWSsPhj0eXQvllrIJQ0Se9tnU5bITWec7FkRUN7mcRZQulVtl0oQO-pAw_eT93qvBt74IFCZCF1-8naYkkQ6kSygUurYttsZEjPEd7B0f6zyVHiB031s"/>
+</div>
+</div>
+</header>
+<!-- Page Content -->
+<main class="flex-1 p-8 overflow-y-auto">
+<!-- Header Section -->
+<div class="flex justify-between items-end mb-8">
+<div>
+<h1 class="text-2xl font-bold font-headline text-on-surface tracking-tight mb-2">Beneficiary Management</h1>
+<p class="text-sm text-on-surface-variant font-label">Manage registered families, update Aadhaar details, and verify ration categories.</p>
+</div>
+<button class="bg-gradient-to-br from-primary to-primary-container text-on-primary px-6 py-3 rounded-md font-label text-sm font-medium flex items-center shadow-[0_12px_32px_-4px_rgba(25,28,29,0.08)] hover:opacity-90 transition-opacity">
+<span class="material-symbols-outlined mr-2 text-sm" data-icon="add">add</span>
+                    Add New Beneficiary
+                </button>
+</div>
+<!-- Filters & Search Bar -->
+<div class="bg-surface-container-lowest rounded-xl p-4 mb-6 shadow-sm flex flex-col md:flex-row gap-4 items-center justify-between">
+<div class="flex-1 w-full relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-on-surface-variant" data-icon="search">search</span>
+<input class="w-full pl-12 pr-4 py-3 bg-surface-container-high/50 rounded-lg border-none focus:ring-2 focus:ring-surface-tint focus:bg-surface-container-lowest text-sm font-label transition-all outline-none" placeholder="Search by Aadhaar Number or Head of Family Name..." type="text"/>
+</div>
+<div class="flex items-center gap-3 w-full md:w-auto overflow-x-auto pb-2 md:pb-0">
+<span class="text-xs font-semibold text-on-surface-variant uppercase tracking-wider font-label whitespace-nowrap">Category:</span>
+<button class="px-4 py-2 bg-primary-fixed text-on-primary-fixed rounded-full text-sm font-label font-medium whitespace-nowrap border border-primary/10">All</button>
+<button class="px-4 py-2 bg-surface hover:bg-surface-container-low text-on-surface rounded-full text-sm font-label font-medium whitespace-nowrap border border-outline-variant/30 transition-colors">AAY (Antyodaya)</button>
+<button class="px-4 py-2 bg-surface hover:bg-surface-container-low text-on-surface rounded-full text-sm font-label font-medium whitespace-nowrap border border-outline-variant/30 transition-colors">BPL (Below Poverty Line)</button>
+<button class="px-4 py-2 bg-surface hover:bg-surface-container-low text-on-surface rounded-full text-sm font-label font-medium whitespace-nowrap border border-outline-variant/30 transition-colors">APL (Above Poverty Line)</button>
+</div>
+</div>
+<!-- Data Table (Bento Style Cards) -->
+<div class="grid grid-cols-1 gap-4">
+<!-- Table Header (Visual only, hidden on small screens) -->
+<div class="hidden md:grid grid-cols-12 gap-4 px-6 py-3 text-xs font-semibold text-on-surface-variant uppercase tracking-wider font-label border-b border-outline-variant/10">
+<div class="col-span-3">Head of Family</div>
+<div class="col-span-3">Aadhaar ID</div>
+<div class="col-span-2 text-center">Family Size</div>
+<div class="col-span-2">Category</div>
+<div class="col-span-2 text-right">Actions</div>
+</div>
+<!-- Row 1 -->
+<div class="bg-surface-container-lowest rounded-xl p-4 md:px-6 md:py-4 shadow-sm hover:shadow-[0_12px_32px_-4px_rgba(25,28,29,0.04)] transition-shadow grid grid-cols-1 md:grid-cols-12 gap-4 items-center group">
+<div class="col-span-1 md:col-span-3 flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center text-on-primary-fixed font-bold font-headline text-sm">
+                            RD
+                        </div>
+<div>
+<p class="text-sm font-semibold text-on-surface font-label">Ramesh Devi</p>
+<p class="text-xs text-on-surface-variant font-label mt-0.5">ID: BEN-49201</p>
+</div>
+</div>
+<div class="col-span-1 md:col-span-3">
+<div class="flex items-center text-sm font-medium text-on-surface font-label">
+<span class="material-symbols-outlined text-[18px] mr-2 text-on-surface-variant" data-icon="badge">badge</span>
+                            XXXX - XXXX - 8492
+                        </div>
+</div>
+<div class="col-span-1 md:col-span-2 flex md:justify-center items-center">
+<div class="flex items-center gap-1 bg-surface-container px-3 py-1 rounded-md">
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant" data-icon="person">person</span>
+<span class="text-sm font-semibold text-on-surface font-label">4 Members</span>
+</div>
+</div>
+<div class="col-span-1 md:col-span-2 flex items-center">
+<span class="px-3 py-1 bg-secondary-container text-on-secondary-container rounded-md text-xs font-bold font-label uppercase tracking-wider">AAY</span>
+</div>
+<div class="col-span-1 md:col-span-2 flex items-center justify-end gap-2 mt-4 md:mt-0">
+<button class="p-2 text-primary hover:bg-primary-fixed rounded-md transition-colors" title="View Details">
+<span class="material-symbols-outlined text-[20px]" data-icon="visibility">visibility</span>
+</button>
+<button class="p-2 text-on-surface-variant hover:bg-surface-container-high rounded-md transition-colors" title="Edit">
+<span class="material-symbols-outlined text-[20px]" data-icon="edit">edit</span>
+</button>
+</div>
+</div>
+<!-- Row 2 -->
+<div class="bg-surface-container-low rounded-xl p-4 md:px-6 md:py-4 grid grid-cols-1 md:grid-cols-12 gap-4 items-center group">
+<div class="col-span-1 md:col-span-3 flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface font-bold font-headline text-sm">
+                            SK
+                        </div>
+<div>
+<p class="text-sm font-semibold text-on-surface font-label">Suresh Kumar</p>
+<p class="text-xs text-on-surface-variant font-label mt-0.5">ID: BEN-49202</p>
+</div>
+</div>
+<div class="col-span-1 md:col-span-3">
+<div class="flex items-center text-sm font-medium text-on-surface font-label">
+<span class="material-symbols-outlined text-[18px] mr-2 text-on-surface-variant" data-icon="badge">badge</span>
+                            XXXX - XXXX - 1102
+                        </div>
+</div>
+<div class="col-span-1 md:col-span-2 flex md:justify-center items-center">
+<div class="flex items-center gap-1 bg-surface-container px-3 py-1 rounded-md">
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant" data-icon="person">person</span>
+<span class="text-sm font-semibold text-on-surface font-label">2 Members</span>
+</div>
+</div>
+<div class="col-span-1 md:col-span-2 flex items-center">
+<span class="px-3 py-1 bg-surface-container-high text-on-surface rounded-md text-xs font-bold font-label uppercase tracking-wider">BPL</span>
+</div>
+<div class="col-span-1 md:col-span-2 flex items-center justify-end gap-2 mt-4 md:mt-0">
+<button class="p-2 text-primary hover:bg-primary-fixed rounded-md transition-colors" title="View Details">
+<span class="material-symbols-outlined text-[20px]" data-icon="visibility">visibility</span>
+</button>
+<button class="p-2 text-on-surface-variant hover:bg-surface-container-highest rounded-md transition-colors" title="Edit">
+<span class="material-symbols-outlined text-[20px]" data-icon="edit">edit</span>
+</button>
+</div>
+</div>
+<!-- Row 3 -->
+<div class="bg-surface-container-lowest rounded-xl p-4 md:px-6 md:py-4 shadow-sm hover:shadow-[0_12px_32px_-4px_rgba(25,28,29,0.04)] transition-shadow grid grid-cols-1 md:grid-cols-12 gap-4 items-center group">
+<div class="col-span-1 md:col-span-3 flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed font-bold font-headline text-sm">
+                            MP
+                        </div>
+<div>
+<p class="text-sm font-semibold text-on-surface font-label">Meena Patel</p>
+<p class="text-xs text-error font-label mt-0.5 flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]" data-icon="warning">warning</span>
+                                Aadhaar Pending Verification
+                            </p>
+</div>
+</div>
+<div class="col-span-1 md:col-span-3">
+<div class="flex items-center text-sm font-medium text-on-surface-variant italic font-label">
+<span class="material-symbols-outlined text-[18px] mr-2 text-outline-variant" data-icon="badge">badge</span>
+                            Not Linked
+                        </div>
+</div>
+<div class="col-span-1 md:col-span-2 flex md:justify-center items-center">
+<div class="flex items-center gap-1 bg-surface-container px-3 py-1 rounded-md">
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant" data-icon="person">person</span>
+<span class="text-sm font-semibold text-on-surface font-label">6 Members</span>
+</div>
+</div>
+<div class="col-span-1 md:col-span-2 flex items-center">
+<span class="px-3 py-1 bg-surface-container-high text-on-surface rounded-md text-xs font-bold font-label uppercase tracking-wider">APL</span>
+</div>
+<div class="col-span-1 md:col-span-2 flex items-center justify-end gap-2 mt-4 md:mt-0">
+<button class="p-2 text-primary hover:bg-primary-fixed rounded-md transition-colors" title="View Details">
+<span class="material-symbols-outlined text-[20px]" data-icon="visibility">visibility</span>
+</button>
+<button class="p-2 text-on-surface-variant hover:bg-surface-container-high rounded-md transition-colors" title="Edit">
+<span class="material-symbols-outlined text-[20px]" data-icon="edit">edit</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Pagination (Simple) -->
+<div class="flex justify-between items-center mt-8">
+<p class="text-sm text-on-surface-variant font-label">Showing 1 to 3 of 420 entries</p>
+<div class="flex gap-2">
+<button class="px-3 py-2 rounded-md bg-surface-container hover:bg-surface-container-high text-on-surface-variant transition-colors disabled:opacity-50" disabled="">
+<span class="material-symbols-outlined text-[20px]" data-icon="chevron_left">chevron_left</span>
+</button>
+<button class="px-3 py-2 rounded-md bg-primary text-on-primary text-sm font-semibold font-label">1</button>
+<button class="px-3 py-2 rounded-md bg-surface-container hover:bg-surface-container-high text-on-surface text-sm font-medium font-label transition-colors">2</button>
+<button class="px-3 py-2 rounded-md bg-surface-container hover:bg-surface-container-high text-on-surface text-sm font-medium font-label transition-colors">3</button>
+<span class="px-2 py-2 text-on-surface-variant">...</span>
+<button class="px-3 py-2 rounded-md bg-surface-container hover:bg-surface-container-high text-on-surface-variant transition-colors">
+<span class="material-symbols-outlined text-[20px]" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+</div>
+</main>
+</div>
+</body></html>

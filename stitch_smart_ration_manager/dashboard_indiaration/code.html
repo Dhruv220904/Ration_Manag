@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Dashboard - IndiaRation</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;family=Public+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-fixed-variant": "#005303",
+                        "on-secondary-container": "#007306",
+                        "surface-tint": "#0c56d0",
+                        "on-tertiary-container": "#ffc6b2",
+                        "surface-container-low": "#f3f4f5",
+                        "surface-container": "#edeeef",
+                        "on-primary": "#ffffff",
+                        "tertiary-container": "#a33500",
+                        "on-secondary-fixed": "#002200",
+                        "outline-variant": "#c3c6d6",
+                        "primary-fixed": "#dae2ff",
+                        "on-secondary": "#ffffff",
+                        "tertiary-fixed-dim": "#ffb59b",
+                        "on-error-container": "#93000a",
+                        "inverse-on-surface": "#f0f1f2",
+                        "secondary-fixed": "#94fa81",
+                        "secondary-container": "#91f77e",
+                        "primary-container": "#0052cc",
+                        "error": "#ba1a1a",
+                        "primary-fixed-dim": "#b2c5ff",
+                        "error-container": "#ffdad6",
+                        "tertiary-fixed": "#ffdbcf",
+                        "on-tertiary-fixed-variant": "#812800",
+                        "tertiary": "#7b2600",
+                        "on-primary-container": "#c4d2ff",
+                        "on-error": "#ffffff",
+                        "on-background": "#191c1d",
+                        "surface-dim": "#d9dadb",
+                        "secondary-fixed-dim": "#79dd68",
+                        "inverse-surface": "#2e3132",
+                        "surface": "#f8f9fa",
+                        "primary": "#003d9b",
+                        "surface-container-high": "#e7e8e9",
+                        "on-tertiary-fixed": "#380d00",
+                        "on-surface-variant": "#434654",
+                        "secondary": "#006e06",
+                        "on-primary-fixed": "#001848",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "inverse-primary": "#b2c5ff",
+                        "outline": "#737685",
+                        "surface-bright": "#f8f9fa",
+                        "background": "#f8f9fa",
+                        "surface-container-highest": "#e1e3e4",
+                        "on-surface": "#191c1d",
+                        "on-primary-fixed-variant": "#0040a2",
+                        "surface-variant": "#e1e3e4"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {},
+                    "fontFamily": {
+                        "headline": [
+                            "Inter"
+                        ],
+                        "body": [
+                            "Inter"
+                        ],
+                        "label": [
+                            "Public Sans"
+                        ]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: theme('colors.surface');
+            color: theme('colors.on-surface');
+        }
+        .font-label {
+            font-family: 'Public Sans', sans-serif;
+        }
+        /* Gradient for Primary Actions */
+        .btn-primary-gradient {
+            background: linear-gradient(135deg, theme('colors.primary'), theme('colors.primary-container'));
+        }
+        /* Glassmorphism */
+        .glass-header {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        /* Soft Ambient Shadow */
+        .ambient-shadow {
+            box-shadow: 0 12px 32px -4px rgba(25, 28, 29, 0.08);
+        }
+    </style>
+</head>
+<body class="flex h-screen overflow-hidden antialiased selection:bg-primary-fixed-dim selection:text-on-primary-fixed">
+<!-- SideNavBar -->
+<nav class="hidden md:flex flex-col h-screen w-64 fixed left-0 top-0 z-40 bg-slate-50 dark:bg-slate-950 border-r-0 no-shadows p-4 space-y-2 justify-between overflow-y-auto" style="background-color: theme('colors.surface-container-low');">
+<div>
+<!-- Header -->
+<div class="mb-8 px-4 py-2">
+<div class="flex items-center gap-3 mb-2">
+<img alt="Government Seal" class="w-10 h-10 rounded-full object-cover" data-alt="Official looking golden seal or emblem on dark background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC6or_g5NTryUyYSjTxyRFBWbsW5HyTbzqsvesoLJLh-N4a7Dg5eKqxUzpGWfwiHggmHg2ZfO557veiMp8I9YDwQuUsQjDEf17kPKdTV5-fvSn0Arfn8SKFASuUyYrDmEqncmQ2LPGPcLfVIiKUdh8AyHBzFLzEgTKNb9SOKXL6x90qX7TNMbEDN61CTwRD0J5XaEduZDHNUy1g5qZRh4-D9u-T5qEgxws_A6uBqbMzL74T4ihlXWPTDcjZrDmoa-Lb8MjEnuQ04dB5"/>
+<h1 class="text-lg font-bold text-slate-900 dark:text-slate-100 font-headline">Ration System</h1>
+</div>
+<p class="text-xs font-semibold text-slate-500 font-label">Department of Food</p>
+</div>
+<!-- Tabs -->
+<ul class="space-y-1">
+<!-- Active: Dashboard -->
+<li>
+<a class="flex items-center gap-3 px-4 py-3 bg-white dark:bg-slate-800 text-blue-700 dark:text-blue-300 shadow-sm rounded-lg font-bold font-label transition-transform translate-x-1" href="#" style="background-color: theme('colors.surface-container-lowest'); color: theme('colors.primary');">
+<span class="material-symbols-outlined text-[20px]">dashboard</span>
+<span>Dashboard</span>
+</a>
+</li>
+<!-- Inactive Tabs -->
+<li>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-600 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-800 transition-all rounded-lg font-label font-semibold text-xs" href="#" style="color: theme('colors.on-surface-variant');">
+<span class="material-symbols-outlined text-[20px]">group</span>
+<span>Beneficiaries</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-600 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-800 transition-all rounded-lg font-label font-semibold text-xs" href="#" style="color: theme('colors.on-surface-variant');">
+<span class="material-symbols-outlined text-[20px]">calculate</span>
+<span>Allocation</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-600 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-800 transition-all rounded-lg font-label font-semibold text-xs" href="#" style="color: theme('colors.on-surface-variant');">
+<span class="material-symbols-outlined text-[20px]">conveyor_belt</span>
+<span>Distribution</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-600 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-800 transition-all rounded-lg font-label font-semibold text-xs" href="#" style="color: theme('colors.on-surface-variant');">
+<span class="material-symbols-outlined text-[20px]">inventory_2</span>
+<span>Inventory</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-600 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-800 transition-all rounded-lg font-label font-semibold text-xs" href="#" style="color: theme('colors.on-surface-variant');">
+<span class="material-symbols-outlined text-[20px]">history</span>
+<span>History</span>
+</a>
+</li>
+</ul>
+</div>
+<div>
+<!-- Emergency CTA -->
+<button class="w-full mb-4 px-4 py-3 rounded-lg text-sm font-semibold flex items-center justify-center gap-2 transition-all font-label" style="background-color: theme('colors.error-container'); color: theme('colors.on-error-container');">
+<span class="material-symbols-outlined text-[18px]">warning</span>
+                Emergency Alert
+            </button>
+<!-- Footer Tabs -->
+<ul class="space-y-1 border-t border-transparent pt-4" style="border-top-color: theme('colors.outline-variant'); border-top-width: 1px; border-top-style: solid;">
+<li>
+<a class="flex items-center gap-3 px-4 py-2 text-slate-600 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-800 transition-all rounded-lg font-label font-semibold text-xs" href="#" style="color: theme('colors.on-surface-variant');">
+<span class="material-symbols-outlined text-[18px]">help</span>
+<span>Help</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-3 px-4 py-2 text-slate-600 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-800 transition-all rounded-lg font-label font-semibold text-xs" href="#" style="color: theme('colors.on-surface-variant');">
+<span class="material-symbols-outlined text-[18px]">logout</span>
+<span>Logout</span>
+</a>
+</li>
+</ul>
+</div>
+</nav>
+<!-- Main Content Area -->
+<div class="flex-1 flex flex-col md:ml-64 bg-surface h-full overflow-hidden" style="background-color: theme('colors.surface');">
+<!-- TopAppBar -->
+<header class="flex justify-between items-center w-full px-6 py-3 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md shadow-sm dark:shadow-none docked full-width top-0 sticky z-50 glass-header" style="background-color: rgba(248, 249, 250, 0.8);">
+<div class="flex items-center gap-4">
+<!-- Mobile Menu Trigger -->
+<button class="md:hidden p-2 text-on-surface hover:bg-surface-container-high rounded-full transition-colors">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<div class="text-xl font-black text-blue-800 dark:text-blue-300 tracking-tight font-headline" style="color: theme('colors.primary');">IndiaRation</div>
+</div>
+<div class="flex items-center gap-6">
+<!-- Actions -->
+<div class="flex items-center gap-2">
+<button class="p-2 text-slate-500 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors rounded-full" style="color: theme('colors.on-surface-variant');">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="p-2 text-slate-500 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors rounded-full" style="color: theme('colors.on-surface-variant');">
+<span class="material-symbols-outlined">settings</span>
+</button>
+</div>
+<!-- Primary Trailing Action / Profile -->
+<div class="flex items-center gap-3 pl-4 border-l border-transparent" style="border-left-color: rgba(195, 198, 214, 0.15); border-left-width: 1px; border-left-style: solid;">
+<div class="hidden sm:block text-right">
+<p class="text-sm font-medium font-label" style="color: theme('colors.on-surface');">Fair Price Shop #402</p>
+<p class="text-xs text-slate-500 font-label" style="color: theme('colors.on-surface-variant');">Operator Profile</p>
+</div>
+<img alt="Operator Profile" class="w-10 h-10 rounded-full object-cover border-2 border-transparent" data-alt="Portrait of an Indian man in a professional setting looking forward" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3ycmCXy3AJVvyJPJRvyWggIX1JnQqchJds_ZbWw3R8kZ4BWTjK4q_FVKw3Ct_vhVWK0yNGI7iDEJHxr6EXObYPaEyIRR9xu2tU_r-hQj2USK6abYj-jqeB20o9NQhwaF33Niqd3_pPow_aqd-hKfrKoXyJVW7ZQcvNfnD8OJkwkTKHXs7dkq0-GNLMasSPU_fV3AUxuzUrUnbSligyfDcym3LDkqFmDF6dwLPwnKZeYGHbGFcj-V7_ofxdBjWrrmPNjKOPEN15w24"/>
+</div>
+</div>
+</header>
+<!-- Canvas / Dashboard Content -->
+<main class="flex-1 overflow-y-auto p-4 md:p-8 lg:p-12 space-y-12 pb-24">
+<!-- Page Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+<div>
+<h2 class="text-3xl md:text-4xl font-headline font-bold mb-2 tracking-tight" style="color: theme('colors.on-surface');">Today's Overview</h2>
+<p class="text-base md:text-lg font-body" style="color: theme('colors.on-surface-variant');">Real-time status for Fair Price Shop #402</p>
+</div>
+<button class="btn-primary-gradient text-on-primary px-6 py-3 rounded-lg font-label font-semibold ambient-shadow hover:opacity-90 transition-opacity flex items-center gap-2 self-start md:self-auto w-fit">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">add</span>
+                    New Distribution
+                </button>
+</div>
+<!-- Bento Grid: Stats Hero -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Stat 1 -->
+<div class="rounded-xl p-8 flex flex-col justify-between" style="background-color: theme('colors.surface-container-lowest'); box-shadow: 0 12px 32px -4px rgba(25, 28, 29, 0.04);">
+<div class="flex justify-between items-start mb-6">
+<div class="p-3 rounded-full" style="background-color: theme('colors.primary-fixed'); color: theme('colors.on-primary-fixed');">
+<span class="material-symbols-outlined text-[28px]">groups</span>
+</div>
+<span class="px-3 py-1 rounded-full text-xs font-label font-semibold" style="background-color: theme('colors.secondary-container'); color: theme('colors.on-secondary-container');">+12 this week</span>
+</div>
+<div>
+<p class="text-sm font-label mb-1" style="color: theme('colors.on-surface-variant');">Total Beneficiaries</p>
+<h3 class="text-5xl font-headline font-black tracking-tighter" style="color: theme('colors.on-surface');">4,289</h3>
+</div>
+</div>
+<!-- Stat 2 -->
+<div class="rounded-xl p-8 flex flex-col justify-between" style="background-color: theme('colors.surface-container-lowest'); box-shadow: 0 12px 32px -4px rgba(25, 28, 29, 0.04);">
+<div class="flex justify-between items-start mb-6">
+<div class="p-3 rounded-full" style="background-color: theme('colors.secondary-fixed'); color: theme('colors.on-secondary-fixed');">
+<span class="material-symbols-outlined text-[28px]">local_shipping</span>
+</div>
+</div>
+<div>
+<p class="text-sm font-label mb-1" style="color: theme('colors.on-surface-variant');">Total Distribution (This Month)</p>
+<h3 class="text-5xl font-headline font-black tracking-tighter" style="color: theme('colors.on-surface');">12.5 <span class="text-2xl font-bold" style="color: theme('colors.on-surface-variant');">MT</span></h3>
+</div>
+</div>
+<!-- Stat 3 -->
+<div class="rounded-xl p-8 flex flex-col justify-between" style="background-color: theme('colors.surface-container-lowest'); box-shadow: 0 12px 32px -4px rgba(25, 28, 29, 0.04);">
+<div class="flex justify-between items-start mb-6">
+<div class="p-3 rounded-full" style="background-color: theme('colors.tertiary-fixed'); color: theme('colors.on-tertiary-fixed');">
+<span class="material-symbols-outlined text-[28px]">credit_card</span>
+</div>
+<span class="px-3 py-1 rounded-full text-xs font-label font-semibold" style="background-color: theme('colors.surface-container-high'); color: theme('colors.on-surface-variant');">98% Active</span>
+</div>
+<div>
+<p class="text-sm font-label mb-1" style="color: theme('colors.on-surface-variant');">Active Ration Cards</p>
+<h3 class="text-5xl font-headline font-black tracking-tighter" style="color: theme('colors.on-surface');">1,105</h3>
+</div>
+</div>
+</div>
+<!-- Lower Section Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+<!-- Inventory Status (2 columns on large screens) -->
+<div class="lg:col-span-2 space-y-6">
+<h3 class="text-xl font-headline font-bold" style="color: theme('colors.on-surface');">Live Inventory Status</h3>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+<!-- Rice -->
+<div class="rounded-xl p-6 flex flex-col items-center text-center" style="background-color: theme('colors.surface-container-lowest');">
+<div class="w-24 h-24 rounded-full border-8 mb-4 flex items-center justify-center" style="border-color: theme('colors.secondary-container'); border-left-color: theme('colors.surface-container-high');">
+<span class="material-symbols-outlined text-[32px]" style="color: theme('colors.on-secondary-container');">rice_bowl</span>
+</div>
+<h4 class="font-headline font-bold text-lg mb-1" style="color: theme('colors.on-surface');">Rice</h4>
+<p class="text-sm font-label mb-3" style="color: theme('colors.on-surface-variant');">2.4 MT Available</p>
+<span class="px-3 py-1 rounded-full text-xs font-label font-semibold w-full" style="background-color: theme('colors.secondary-container'); color: theme('colors.on-secondary-container');">Sufficient</span>
+</div>
+<!-- Wheat -->
+<div class="rounded-xl p-6 flex flex-col items-center text-center" style="background-color: theme('colors.surface-container-lowest');">
+<div class="w-24 h-24 rounded-full border-8 mb-4 flex items-center justify-center" style="border-color: theme('colors.tertiary-container'); border-top-color: theme('colors.surface-container-high');">
+<span class="material-symbols-outlined text-[32px]" style="color: theme('colors.on-tertiary-container');">grass</span>
+</div>
+<h4 class="font-headline font-bold text-lg mb-1" style="color: theme('colors.on-surface');">Wheat</h4>
+<p class="text-sm font-label mb-3" style="color: theme('colors.on-surface-variant');">0.8 MT Available</p>
+<span class="px-3 py-1 rounded-full text-xs font-label font-semibold w-full" style="background-color: theme('colors.tertiary-container'); color: theme('colors.on-tertiary-container');">Low Stock</span>
+</div>
+<!-- Sugar -->
+<div class="rounded-xl p-6 flex flex-col items-center text-center" style="background-color: theme('colors.surface-container-lowest');">
+<div class="w-24 h-24 rounded-full border-8 mb-4 flex items-center justify-center" style="border-color: theme('colors.secondary-container'); border-bottom-color: theme('colors.surface-container-high');">
+<span class="material-symbols-outlined text-[32px]" style="color: theme('colors.on-secondary-container');">takeout_dining</span>
+</div>
+<h4 class="font-headline font-bold text-lg mb-1" style="color: theme('colors.on-surface');">Sugar</h4>
+<p class="text-sm font-label mb-3" style="color: theme('colors.on-surface-variant');">1.2 MT Available</p>
+<span class="px-3 py-1 rounded-full text-xs font-label font-semibold w-full" style="background-color: theme('colors.secondary-container'); color: theme('colors.on-secondary-container');">Sufficient</span>
+</div>
+</div>
+</div>
+<!-- Alerts & Actions -->
+<div class="space-y-6">
+<h3 class="text-xl font-headline font-bold" style="color: theme('colors.on-surface');">Urgent Actions</h3>
+<div class="rounded-xl p-6 space-y-4" style="background-color: theme('colors.surface-container-lowest');">
+<!-- Alert Item -->
+<div class="flex items-start gap-4 p-4 rounded-lg" style="background-color: theme('colors.error-container');">
+<span class="material-symbols-outlined mt-0.5" style="color: theme('colors.on-error-container');">warning</span>
+<div>
+<h4 class="font-headline font-bold text-sm mb-1" style="color: theme('colors.on-error-container');">Wheat Stock Critical</h4>
+<p class="font-body text-xs mb-3" style="color: theme('colors.on-error-container'); opacity: 0.9;">Current levels will not meet projected demand for the next 3 days.</p>
+<button class="text-xs font-label font-bold px-3 py-1.5 rounded-md transition-colors" style="background-color: theme('colors.on-error-container'); color: theme('colors.error-container');">Request Restock</button>
+</div>
+</div>
+<!-- Info Item -->
+<div class="flex items-start gap-4 p-4 rounded-lg" style="background-color: theme('colors.surface-container-low');">
+<span class="material-symbols-outlined mt-0.5" style="color: theme('colors.primary');">info</span>
+<div>
+<h4 class="font-headline font-bold text-sm mb-1" style="color: theme('colors.on-surface');">Server Maintenance</h4>
+<p class="font-body text-xs" style="color: theme('colors.on-surface-variant');">Syncing might be delayed between 02:00 AM - 04:00 AM.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>
