@@ -98,7 +98,7 @@ cds watch
 
 ## 🎥 Demo Video
 
-[Add your YouTube demo link here]
+https://youtu.be/wsojGPtr2aw
 
 ---
 
